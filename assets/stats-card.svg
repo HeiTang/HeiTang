@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">HeiTang's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 102, Total Commits  (last year) : 2844, Total PRs: 323, Total Issues: 39, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 104, Total Commits  (last year) : 2845, Total PRs: 323, Total Issues: 39, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 60.212932056489294;
+        stroke-dashoffset: 59.854994519556406;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >102</text>
+      >104</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
